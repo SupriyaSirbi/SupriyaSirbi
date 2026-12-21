@@ -109,9 +109,7 @@ My interests include:
 
 - Automotive Technology and Innovation
 - Functional Safety
-- Engineering Leadership
-- Women in Technology
-- Career Development and Continuous Learning
+- Data Science and Machine Learning
 
 Every speaking opportunity is a chance to exchange
 ideas, challenge perspectives, and inspire others.
