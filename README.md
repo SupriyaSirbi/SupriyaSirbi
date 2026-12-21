@@ -1,40 +1,165 @@
-<h1 align="center">Hi, I'm Supriya Sirbi 👋</h1>
-<h3 align="center">Functional Safety Architect | 13+ Years in Automotive Infotainment | Technology Leader | Artist at Heart</h3>
+# Hi, I'm Supriya Sirbi! 👋
 
-<p align="center">
-  I design and guide the technology behind safer, more connected vehicle experiences — from the cockpit interfaces drivers see to the voice, media, navigation, and mobile ecosystems working behind the scenes.
-</p>
+### 🚗 Functional Safety Architect | Automotive Technology Leader
+### 🎤 International Speaker | 👩‍💻 Women in Tech Advocate | 🎨 Artist
 
-## About me
+> "Engineering safer mobility, empowering women in technology,
+> and finding creativity in everything I do."
 
-I am a **Functional Safety Architect** with more than **13 years of experience in the automotive infotainment domain**. My work spans in-vehicle systems, projection technologies, voice assistants, mobile integration, and automotive applications.
+---
 
-I have contributed across Android and automotive software ecosystems, including:
+## 🌟 A Little About Me
 
-- Android Auto, Apple CarPlay, and CarLife
-- Android applications for navigation, media, launcher, and vehicle functions
-- Voice technologies such as Alexa Auto and Google Voice Assistant
-- System and software integration in complex vehicle environments
-- Functional safety architecture and continuous technology learning
+I'm Supriya Sirbi, an automotive software professional
+with 13 years of experience in the Automotive Infotainment
+domain.
 
-I am equally energized by building technology, shaping inclusive engineering communities, and exploring creativity beyond code.
+My professional journey has evolved from embedded software
+engineering to Functional Safety Architecture, combining
+deep technical expertise with a passion for innovation,
+leadership, and safer mobility.
 
-## Leadership & community
+I believe technology is not just about writing code.
+It's about solving meaningful problems, creating impact,
+and inspiring the next generation of engineers.
 
-- **Chair Lead, Aptiv Technical Women Network** — helping strengthen a community where women in technology can connect, grow, lead, and make their voices heard.
-- **International conference speaker** — sharing perspectives on automotive technology, engineering, leadership, and the future of connected vehicles.
-- **Mentor and advocate** — passionate about inclusive innovation and creating opportunities for the next generation of women in technology.
+Beyond engineering, I'm passionate about art,
+public speaking, and building inclusive communities
+where people can learn, grow, and thrive.
 
-## Creative life
+---
 
-Art is my way of observing, experimenting, and seeing the world differently. My love of art also shapes how I approach technology: with curiosity, empathy, and a belief that the best experiences combine engineering excellence with human imagination.
+## 🚀 My Professional Journey
 
-## Currently exploring
+### 🛡️ Functional Safety Architecture
 
-- Automotive cybersecurity
-- AI frameworks and intelligent vehicle experiences
-- Functional safety
-- Emerging in-vehicle and connected technologies
+My recent work focuses on Functional Safety Architecture
+for automotive software platforms.
+
+Areas of experience and focus:
+
+- Automotive Functional Safety and ISO 26262
+- Safety-oriented software architecture
+- Automotive infotainment platforms
+- Safety requirements and technical safety concepts
+- Safety mechanisms and system monitoring
+- Cross-domain software integration
+- Embedded systems and real-time operating systems
+- Safety analysis and architectural reviews
+
+I am particularly interested in engineering
+automotive systems that combine advanced digital
+experiences with robust safety principles.
+
+### 🚘 13 Years in Automotive Infotainment
+
+Over the past 13 years, I have built my career
+around automotive infotainment technologies,
+embedded software, and platform engineering.
+
+My technical experience spans:
+
+- Automotive Infotainment Systems
+- Embedded Software Development
+- C/C++ Programming
+- Linux and QNX
+- Android Automotive
+- System Integration and Debugging
+- Software Architecture
+- Functional Safety
+- Cross-functional Engineering Collaboration
+
+My journey reflects continuous learning,
+adaptability, and a commitment to engineering excellence.
+
+---
+
+## 👩‍💻 Leadership Beyond Engineering
+
+### 🌸 Aptiv Technical Women Network | Chair Lead
+
+Technology becomes more powerful when diverse
+voices contribute to its future.
+
+As Chair Lead of the Aptiv Technical Women Network,
+I am passionate about:
+
+- Empowering women in engineering
+- Encouraging technical leadership
+- Building supportive professional communities
+- Creating opportunities for knowledge sharing
+- Inspiring women to pursue and grow in STEM careers
+
+I believe leadership is about creating opportunities
+for others to succeed.
+
+---
+
+## 🎤 Speaking Beyond Borders
+
+### International Conferences & Technical Communities
+
+Sharing knowledge is one of my greatest passions.
+
+I enjoy connecting with professionals through
+international conferences, technical discussions,
+and community events.
+
+My interests include:
+
+- Automotive Technology and Innovation
+- Functional Safety
+- Engineering Leadership
+- Women in Technology
+- Career Development and Continuous Learning
+
+Every speaking opportunity is a chance to exchange
+ideas, challenge perspectives, and inspire others.
+
+---
+
+## 🎨 The Artist Behind the Engineer
+
+Engineering challenges my analytical mind.
+Art fuels my imagination.
+
+Outside the world of embedded systems and
+automotive architecture, I love exploring
+my creative side through art.
+
+Art reminds me to:
+
+- Think beyond conventional boundaries
+- Appreciate different perspectives
+- Embrace experimentation
+- Find beauty in simplicity
+- Bring creativity into problem-solving
+
+I believe creativity and engineering
+are powerful partners.
+
+---
+
+## 🧠 What Drives Me
+
+🛡️ Building safer automotive systems
+
+🚗 Advancing automotive technology
+
+👩‍💻 Empowering women in engineering
+
+🎤 Sharing knowledge across communities
+
+🎨 Bringing creativity into technology
+
+🌱 Learning, growing, and inspiring others
+
+---
+
+## 💡 My Philosophy
+
+> "Be technically strong, stay creatively curious,
+> lead with purpose, and never stop learning."
 
 ## Writing & Connect
 
